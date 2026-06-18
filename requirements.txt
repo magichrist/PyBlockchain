@@ -3,4 +3,4 @@ gunicorn
 whitenoise
 numpy==2.2.5
 pycryptodome==3.22.0
-cryptography==44.0.2
+cryptography==48.0.1
